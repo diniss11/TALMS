@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu Digital | O Meu Restaurante</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="menu-icon" id="open-sidebar">
+        <i class="fas fa-bars"></i>
+    </div>
+    
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <i class="fas fa-times" id="close-sidebar"></i>
+        </div>
+        <ul class="sidebar-links">
+            <li><a href="#">Entradas</a></li>
+            <li><a href="#">Pratos Principais</a></li>
+            <li><a href="#">Sobremesas</a></li>
+            <li><a href="#">Bebidas</a></li>
+            <li><a href="#">Vinhos</a></li>
+        </ul>
+    </aside>
+    
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <header class="header">
+        <h1>O Nosso Menu</h1>
+        <div class="underline"></div>
+    </header>
+
+    <nav class="filters">
+        <button class="filter-btn" data-id="todos">Todos</button>
+        <button class="filter-btn" data-id="entradas">Entradas</button>
+        <button class="filter-btn" data-id="principais">Principais</button>
+        <button class="filter-btn" data-id="bebidas">Bebidas</button>
+    </nav>
+
+    <main class="menu-container">
+        </main>
+
+
+        <footer class="footer">
+            <div class="footer-icons">
+                <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook"></i></a>
+            </div>
+            <div class="footer-info">
+                <p>
+                    <i class="fas fa-map-marker-alt"></i> Rua Principal, 123, Cidade
+                    <span class="footer-divider">|</span> 
+                    <i class="fas fa-phone-alt"></i> +351 912 345 678
+                </p>
+            </div>
+            <div class="footer-legal">
+                <a href="#">Política de Privacidade</a>
+                <span>|</span>
+                <a href="#">Termos e Condições</a>
+            </div>
+        </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
